@@ -2,6 +2,8 @@
 
 A living reference app covering 18 React patterns and architectural concepts — from component composition primitives to senior-level system design. Every pattern has an interactive demo and inline source comments explaining the trade-offs.
 
+**Live:** https://panayotoff.github.io/react-patterns/
+
 ## Running
 
 ```bash
